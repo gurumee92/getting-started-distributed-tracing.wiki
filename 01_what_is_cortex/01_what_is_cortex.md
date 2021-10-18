@@ -1,6 +1,6 @@
 # Cortex란 무엇인가
 
-![logo](../logo.png)
+![logo](https://user-images.githubusercontent.com/32067275/137661105-b0ec8f12-dc66-4688-9258-619033d227fc.png)
 
 ## 개요
 
